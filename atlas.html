@@ -1,0 +1,233 @@
+<!DOCTYPE html> <html lang="en"><head>
+<title>Atlas</title>
+<base href=".">
+<meta name="pathname" content="atlas.html">
+<meta name="description" content="S408 - Atlas">
+<meta property="og:title" content="Atlas">
+<meta property="og:description" content="S408 - Atlas">
+<meta property="og:type" content="website">
+<meta property="og:url" content="atlas.html">
+<meta property="og:image" content="undefined">
+<meta charset="UTF-8"><meta property="og:site_name" content="S408"><meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=1.0, maximum-scale=5.0"><script async="" id="webpage-script" src="site-lib/scripts/webpage.js" onload="this.onload=null;this.setAttribute(&quot;loaded&quot;, &quot;true&quot;)"></script><script async="" id="graph-wasm-script" src="site-lib/scripts/graph-wasm.js" onload="this.onload=null;this.setAttribute(&quot;loaded&quot;, &quot;true&quot;)"></script><script async="" id="graph-render-worker-script" src="site-lib/scripts/graph-render-worker.js" onload="this.onload=null;this.setAttribute(&quot;loaded&quot;, &quot;true&quot;)"></script><link rel="icon" href="site-lib/media/favicon.png"><link rel="stylesheet" href="site-lib/styles/obsidian.css"><link rel="preload" href="site-lib/styles/other-plugins.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/other-plugins.css"></noscript><link rel="stylesheet" href="site-lib/styles/theme.css"><link rel="preload" href="site-lib/styles/global-variable-styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/global-variable-styles.css"></noscript><link rel="preload" href="site-lib/styles/main-styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="site-lib/styles/main-styles.css"></noscript><style>body{--line-width:40em;--line-width-adaptive:40em;--file-line-width:40em;--sidebar-width:min(20em, 80vw);--collapse-arrow-size:11px;--tree-vertical-spacing:1.3em;--sidebar-margin:12px}:root{background-color:#202124}.sidebar{height:100%;font-size:14px;z-index:10;min-width:calc(var(--sidebar-width) + var(--divider-width-hover));max-width:calc(var(--sidebar-width) + var(--divider-width-hover));position:relative;overflow:hidden;overflow:clip;transition:min-width ease-in-out,max-width ease-in-out;transition-duration:.2s;contain:size}#left-sidebar{left:0}#right-sidebar{right:0}.sidebar.is-collapsed{min-width:0;max-width:0}.sidebar.floating{position:absolute}.sidebar .leaf-content{height:100%;min-width:calc(var(--sidebar-width) - var(--divider-width-hover));top:0;padding:var(--sidebar-margin);padding-top:4em;line-height:var(--line-height-tight);background-color:var(--background-secondary);transition:background-color,border-right,border-left,box-shadow;transition-duration:var(--color-fade-speed);transition-timing-function:ease-in-out;position:absolute;display:flex;flex-direction:column}.sidebar:not(.is-collapsed) .leaf-content{min-width:calc(max(100%,var(--sidebar-width)) - 3px);max-width:calc(max(100%,var(--sidebar-width)) - 3px)}#left-sidebar-content{left:0;border-top-right-radius:var(--radius-l);border-bottom-right-radius:var(--radius-l)}#right-sidebar-content{right:0;border-top-left-radius:var(--radius-l);border-bottom-left-radius:var(--radius-l)}.sidebar #left-sidebar-content,.sidebar #right-sidebar-content{contain:none!important;container-type:normal!important;animation:none!important}.sidebar:has(.leaf-content:empty):has(.topbar-content:empty){display:none}.sidebar-topbar{height:calc(2.3em + 2 * var(--sidebar-margin));width:var(--sidebar-width);padding:var(--sidebar-margin);z-index:1;position:fixed;display:flex;align-items:center;transition:width ease-in-out;transition-duration:inherit}.sidebar.is-collapsed .sidebar-topbar{width:calc(2.3em + var(--sidebar-margin) * 2)}.sidebar .sidebar-topbar.is-collapsed{width:0}#left-sidebar .sidebar-topbar{left:0;flex-direction:row;border-top-right-radius:var(--radius-l)}#right-sidebar .sidebar-topbar{right:0;flex-direction:row-reverse;border-top-left-radius:var(--radius-l)}#left-sidebar .topbar-content{margin-right:calc(2.3em + var(--sidebar-margin));flex-direction:row}#right-sidebar .topbar-content{margin-left:calc(2.3em + var(--sidebar-margin));flex-direction:row-reverse}.topbar-content{overflow:hidden visible;overflow:clip visible;width:100%;height:100%;display:flex;align-items:center;transition:inherit}.sidebar.is-collapsed .topbar-content{width:0;transition:inherit}.clickable-icon.sidebar-collapse-icon{background-color:transparent;color:var(--icon-color-focused);padding:2px!important;margin:0!important;height:100%!important;width:2.3em!important;margin-inline:0.14em!important;position:absolute}#left-sidebar .clickable-icon.sidebar-collapse-icon{transform:rotateY(180deg);right:var(--sidebar-margin)}#right-sidebar .clickable-icon.sidebar-collapse-icon{transform:rotateY(180deg);left:var(--sidebar-margin)}.clickable-icon.sidebar-collapse-icon svg.svg-icon{width:100%;height:100%}.feature-title{margin-left:1px;text-transform:uppercase;letter-spacing:.06em;margin-top:.75em;margin-bottom:.75em}.feature-header{display:flex;align-items:center;padding-top:0;font-size:1em;padding-left:0}body.floating-sidebars .sidebar{position:absolute}body{transition:background-color var(--color-fade-speed) ease-in-out}#navbar:not(:empty){display:flex;align-items:center;justify-content:space-between;padding:.5em 1em;width:100%}#main{display:flex;flex-direction:column;height:100%;width:100%;align-items:stretch;justify-content:center}#main-horizontal{display:flex;flex-direction:row;flex-grow:1;width:100%;align-items:stretch;justify-content:center}#center-content{flex-basis:100%;max-width:100%;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;transition:opacity .2s ease-in-out;contain:inline-size}.hide{opacity:0!important;transition:opacity .2s ease-in-out;pointer-events:none}#center-content>.obsidian-document{padding-left:2em;padding-right:1em;margin-bottom:0;width:100%;width:-webkit-fill-available;width:-moz-available;width:fill-available;transition:background-color var(--color-fade-speed) ease-in-out;border-top-right-radius:var(--window-radius,var(--radius-m));border-top-left-radius:var(--window-radius,var(--radius-m));overflow-x:hidden!important;overflow-y:auto!important;display:flex!important;flex-direction:column!important;align-items:center!important;contain:inline-size}body #center-content>.obsidian-document>.markdown-preview-sizer{padding-bottom:80vh;width:100%;max-width:var(--line-width);flex-basis:var(--line-width);transition:background-color var(--color-fade-speed) ease-in-out;contain:inline-size}#center-content>.obsidian-document>div{width:100%!important;transition:background-color var(--color-fade-speed) ease-in-out;contain:inline-size}#center-content>.obsidian-document:not([data-type=markdown]).embed{display:flex;padding:1em;height:100%;width:100%;align-items:center;justify-content:center}#center-content>.obsidian-document:not([data-type=markdown]).embed>*{max-width:100%;max-height:100%;object-fit:contain}:not(h1,h2,h3,h4,h5,h6,li):has(> :is(.math,table)){overflow-x:auto!important}#center-content>.obsidian-document:not([data-type=markdown]){overflow-x:auto;contain:content;padding:0;margin:0;height:100%}.obsidian-document[data-type=attachment]{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;width:100%}.obsidian-document[data-type=attachment]>*{outline:0;border:none;box-shadow:none}.obsidian-document[data-type=attachment] :is(img){max-width:90%;max-height:90%;object-fit:contain}.obsidian-document[data-type=attachment]>:is(audio){width:100%;max-width:min(90%,var(--line-width))}.obsidian-document[data-type=attachment]>:is(embed,iframe,video){width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}.canvas-wrapper>:is(.header,.footer){z-index:100;position:absolute;display:flex;justify-content:center;flex-direction:column;width:100%;align-items:center}.scroll-highlight{position:absolute;width:100%;height:100%;pointer-events:none;z-index:1000;background-color:hsla(var(--color-accent-hsl),.25);opacity:0;padding:1em;inset:50%;translate:-50% -50%;border-radius:var(--radius-s)}</style><script defer="">async function loadIncludes(){let e=document.querySelectorAll("link[itemprop='include']");for(const t of e){let e=t.getAttribute("href");try{let o="";if(e.startsWith("https:")||e.startsWith("http:")||"file:"!=window.location.protocol){const n=await fetch(e);if(!n.ok){console.log("Could not include file: "+e),t?.remove();continue}o=await n.text()}else{const t=document.getElementById(btoa(encodeURI(e)));if(t){const e=JSON.parse(decodeURI(atob(t.getAttribute("value")??"")));o=e?.data??""}}let n=document.createRange().createContextualFragment(o);t.before(n),t.remove(),console.log("Included text: "+o),console.log("Included file: "+e)}catch(o){t?.remove(),console.log("Could not include file: "+e,o);continue}}}document.addEventListener("DOMContentLoaded",(()=>{loadIncludes()}));let isFileProtocol="file:"==location.protocol;function waitLoadScripts(e,t){let o=e.map((e=>document.getElementById(e+"-script")));!function e(n){let l=o[n],c=n+1;l?(l&&"true"!=l.getAttribute("loaded")||n<o.length&&e(c),n<o.length&&l.addEventListener("load",(()=>e(c)))):n<o.length?e(c):t()}(0)}</script></head><body class="publish css-settings-manager mod-macos is-hidden-frameless show-inline-title show-ribbon show-view-header minimal-default-light minimal-default-dark links-ext-on trim-cols zoom-off sidebar-tabs-default is-focused"><script defer="">let theme=localStorage.getItem("theme")||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");"dark"==theme?(document.body.classList.add("theme-dark"),document.body.classList.remove("theme-light")):(document.body.classList.add("theme-light"),document.body.classList.remove("theme-dark")),window.innerWidth<480?document.body.classList.add("is-phone"):window.innerWidth<768?document.body.classList.add("is-tablet"):window.innerWidth<1024?document.body.classList.add("is-small-screen"):document.body.classList.add("is-large-screen")</script><div class="parsed-feature-container" style="display: contents;"><link itemprop="include" href="site-lib/html/custom-head-content-content.html"></div><div id="main"><div id="navbar"></div><div id="main-horizontal"><div id="left-content" class="leaf" style="--sidebar-width: var(--sidebar-width-left);"><div id="left-sidebar" class="sidebar"><div class="sidebar-handle"></div><div class="sidebar-topbar"><div class="topbar-content"><div id="search-container"><div id="search-wrapper"><input enterkeyhint="search" type="search" spellcheck="false" placeholder="Search..."><div aria-label="Clear search" id="search-clear-button"></div></div></div></div><div class="clickable-icon sidebar-collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M21 3H3C1.89543 3 1 3.89543 1 5V19C1 20.1046 1.89543 21 3 21H21C22.1046 21 23 20.1046 23 19V5C23 3.89543 22.1046 3 21 3Z"></path><path d="M10 4V20"></path><path d="M4 7H7"></path><path d="M4 10H7"></path><path d="M4 13H7"></path></svg></div></div><div class="sidebar-content-wrapper"><div id="left-sidebar-content" class="leaf-content"><link itemprop="include" href="site-lib/html/file-tree-content.html"></div></div><script defer="">let ls = document.querySelector("#left-sidebar"); ls.classList.toggle("is-collapsed", window.innerWidth < 768); ls.style.setProperty("--sidebar-width", localStorage.getItem("sidebar-left-width"));</script></div></div><div id="center-content" class="leaf"><div class="obsidian-document markdown-preview-view markdown-rendered node-insert-event is-readable-line-width show-indentation-guide show-properties" data-type="markdown"><style id="MJX-CHTML-styles"></style><pre class="frontmatter language-yaml" style="display: none;"><code class="language-yaml is-loaded"><span class="token key atrule">title</span><span class="token punctuation">:</span> Atlas
+<span class="token key atrule">slug</span><span class="token punctuation">:</span> atlas
+<span class="token key atrule">type</span><span class="token punctuation">:</span> index</code><button class="copy-code-button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-copy"><rect x="8" y="8" width="14" height="14" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg></button></pre><div class="markdown-preview-sizer markdown-preview-section"><div class="header"><h1 class="page-title heading inline-title" id="_0"></h1><div class="data-bar"></div></div><div class="markdown-preview-pusher" style="width: 1px; height: 0.1px; margin-bottom: 0px;"></div><div class="el-h1"><h1 data-heading="Atlas" dir="auto" class="heading" id="Atlas_0"><span class="heading-collapse-indicator collapse-indicator collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon right-triangle"><path d="M3 8L12 17L21 8"></path></svg></span>Atlas</h1></div><div class="el-p"><p dir="auto">viagem não linear por territórios da imaginação.</p></div><div class="el-table" dir="auto" style="overflow-x: auto;"><table>
+<thead>
+<tr>
+<th dir="auto"><a data-href="01" href="atlas/18_avuntitled/01.html#_0" class="internal-link" target="_self" rel="noopener nofollow">01</a></th>
+<th dir="auto"><a data-href="02" href="atlas/18_avuntitled/02.html#_0" class="internal-link" target="_self" rel="noopener nofollow">02</a></th>
+<th dir="auto"><a data-href="03" href="atlas/18_avuntitled/03.html#_0" class="internal-link" target="_self" rel="noopener nofollow">03</a></th>
+<th dir="auto"><a data-href="04" href="atlas/18_avuntitled/04.html#_0" class="internal-link" target="_self" rel="noopener nofollow">04</a></th>
+<th dir="auto"><a data-href="05" href="atlas/18_avuntitled/05.html#_0" class="internal-link" target="_self" rel="noopener nofollow">05</a></th>
+<th dir="auto"><a data-href="06" href="atlas/18_avuntitled/06.html#_0" class="internal-link" target="_self" rel="noopener nofollow">06</a></th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+<th dir="auto"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="auto"><a data-href="07" href="atlas/18_truth/07.html#_0" class="internal-link" target="_self" rel="noopener nofollow">07</a></td>
+<td dir="auto"><a data-href="08" href="atlas/18_truth/08.html#_0" class="internal-link" target="_self" rel="noopener nofollow">08</a></td>
+<td dir="auto"><a data-href="09" href="atlas/18_truth/09.html#_0" class="internal-link" target="_self" rel="noopener nofollow">09</a></td>
+<td dir="auto"><a data-href="10" href="atlas/18_truth/10.html#_0" class="internal-link" target="_self" rel="noopener nofollow">10</a></td>
+<td dir="auto"><a data-href="11" href="atlas/18_truth/11.html#_0" class="internal-link" target="_self" rel="noopener nofollow">11</a></td>
+<td dir="auto"><a data-href="12" href="atlas/18_truth/12.html#_0" class="internal-link" target="_self" rel="noopener nofollow">12</a></td>
+<td dir="auto"><a data-href="13" href="atlas/18_truth/13.html#_0" class="internal-link" target="_self" rel="noopener nofollow">13</a></td>
+<td dir="auto"><a data-href="14" href="atlas/18_truth/14.html#_0" class="internal-link" target="_self" rel="noopener nofollow">14</a></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="15" href="atlas/20_things/15.html#_0" class="internal-link" target="_self" rel="noopener nofollow">15</a></td>
+<td dir="auto"><a data-href="16" href="atlas/20_things/16.html#_0" class="internal-link" target="_self" rel="noopener nofollow">16</a></td>
+<td dir="auto"><a data-href="17" href="atlas/20_things/17.html#_0" class="internal-link" target="_self" rel="noopener nofollow">17</a></td>
+<td dir="auto"><a data-href="18" href="atlas/20_things/18.html#_0" class="internal-link" target="_self" rel="noopener nofollow">18</a></td>
+<td dir="auto"><a data-href="19" href="atlas/20_things/19.html#_0" class="internal-link" target="_self" rel="noopener nofollow">19</a></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="20" href="atlas/21_seeing/20.html#_0" class="internal-link" target="_self" rel="noopener nofollow">20</a></td>
+<td dir="auto"><a data-href="21" href="atlas/21_seeing/21.html#_0" class="internal-link" target="_self" rel="noopener nofollow">21</a></td>
+<td dir="auto"><a data-href="22" href="atlas/21_seeing/22.html#_0" class="internal-link" target="_self" rel="noopener nofollow">22</a></td>
+<td dir="auto"><a data-href="23" href="atlas/21_seeing/23.html#_0" class="internal-link" target="_self" rel="noopener nofollow">23</a></td>
+<td dir="auto"><a data-href="24" href="atlas/21_seeing/24.html#_0" class="internal-link" target="_self" rel="noopener nofollow">24</a></td>
+<td dir="auto"><a data-href="25" href="atlas/21_seeing/25.html#_0" class="internal-link" target="_self" rel="noopener nofollow">25</a></td>
+<td dir="auto"><a data-href="26" href="atlas/21_seeing/26.html#_0" class="internal-link" target="_self" rel="noopener nofollow">26</a></td>
+<td dir="auto"><a data-href="27" href="atlas/21_seeing/27.html#_0" class="internal-link" target="_self" rel="noopener nofollow">27</a></td>
+<td dir="auto"><a data-href="28" href="atlas/21_seeing/28.html#_0" class="internal-link" target="_self" rel="noopener nofollow">28</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="29" href="atlas/21_seeing/29.html#_0" class="internal-link" target="_self" rel="noopener nofollow">29</a></td>
+<td dir="auto"><a data-href="30" href="atlas/21_seeing/30.html#_0" class="internal-link" target="_self" rel="noopener nofollow">30</a></td>
+<td dir="auto"><a data-href="31" href="atlas/21_seeing/31.html#_0" class="internal-link" target="_self" rel="noopener nofollow">31</a></td>
+<td dir="auto"><a data-href="32" href="atlas/21_seeing/32.html#_0" class="internal-link" target="_self" rel="noopener nofollow">32</a></td>
+<td dir="auto"><a data-href="33" href="atlas/21_seeing/33.html#_0" class="internal-link" target="_self" rel="noopener nofollow">33</a></td>
+<td dir="auto"><a data-href="34" href="atlas/21_seeing/34.html#_0" class="internal-link" target="_self" rel="noopener nofollow">34</a></td>
+<td dir="auto"><a data-href="35" href="atlas/21_seeing/35.html#_0" class="internal-link" target="_self" rel="noopener nofollow">35</a></td>
+<td dir="auto"><a data-href="36" href="atlas/21_seeing/36.html#_0" class="internal-link" target="_self" rel="noopener nofollow">36</a></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="37" href="atlas/22_wedontsee/37.html#_0" class="internal-link" target="_self" rel="noopener nofollow">37</a></td>
+<td dir="auto"><a data-href="38" href="atlas/22_wedontsee/38.html#_0" class="internal-link" target="_self" rel="noopener nofollow">38</a></td>
+<td dir="auto"><a data-href="39" href="atlas/22_wedontsee/39.html#_0" class="internal-link" target="_self" rel="noopener nofollow">39</a></td>
+<td dir="auto"><a data-href="40" href="atlas/22_wedontsee/40.html#_0" class="internal-link" target="_self" rel="noopener nofollow">40</a></td>
+<td dir="auto"><a data-href="41" href="atlas/22_wedontsee/41.html#_0" class="internal-link" target="_self" rel="noopener nofollow">41</a></td>
+<td dir="auto"><a data-href="42" href="atlas/22_wedontsee/42.html#_0" class="internal-link" target="_self" rel="noopener nofollow">42</a></td>
+<td dir="auto"><a data-href="43" href="atlas/22_wedontsee/43.html#_0" class="internal-link" target="_self" rel="noopener nofollow">43</a></td>
+<td dir="auto"><a data-href="44" href="atlas/22_wedontsee/44.html#_0" class="internal-link" target="_self" rel="noopener nofollow">44</a></td>
+<td dir="auto"><a data-href="45" href="atlas/22_wedontsee/45.html#_0" class="internal-link" target="_self" rel="noopener nofollow">45</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="46" href="atlas/22_wedontsee/46.html#_0" class="internal-link" target="_self" rel="noopener nofollow">46</a></td>
+<td dir="auto"><a data-href="47" href="atlas/22_wedontsee/47.html#_0" class="internal-link" target="_self" rel="noopener nofollow">47</a></td>
+<td dir="auto"><a data-href="48" href="atlas/22_wedontsee/48.html#_0" class="internal-link" target="_self" rel="noopener nofollow">48</a></td>
+<td dir="auto"><a data-href="49" href="atlas/22_wedontsee/49.html#_0" class="internal-link" target="_self" rel="noopener nofollow">49</a></td>
+<td dir="auto"><a data-href="50" href="atlas/22_wedontsee/50.html#_0" class="internal-link" target="_self" rel="noopener nofollow">50</a></td>
+<td dir="auto"><a data-href="51" href="atlas/22_wedontsee/51.html#_0" class="internal-link" target="_self" rel="noopener nofollow">51</a></td>
+<td dir="auto"><a data-href="52" href="atlas/22_wedontsee/52.html#_0" class="internal-link" target="_self" rel="noopener nofollow">52</a></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="53" href="atlas/23_innothing/53.html#_0" class="internal-link" target="_self" rel="noopener nofollow">53</a></td>
+<td dir="auto"><a data-href="54" href="atlas/23_innothing/54.html#_0" class="internal-link" target="_self" rel="noopener nofollow">54</a></td>
+<td dir="auto"><a data-href="55" href="atlas/23_innothing/55.html#_0" class="internal-link" target="_self" rel="noopener nofollow">55</a></td>
+<td dir="auto"><a data-href="56" href="atlas/23_innothing/56.html#_0" class="internal-link" target="_self" rel="noopener nofollow">56</a></td>
+<td dir="auto"><a data-href="57" href="atlas/23_innothing/57.html#_0" class="internal-link" target="_self" rel="noopener nofollow">57</a></td>
+<td dir="auto"><a data-href="58" href="atlas/23_innothing/58.html#_0" class="internal-link" target="_self" rel="noopener nofollow">58</a></td>
+<td dir="auto"><a data-href="59" href="atlas/23_innothing/59.html#_0" class="internal-link" target="_self" rel="noopener nofollow">59</a></td>
+<td dir="auto"><a data-href="60" href="atlas/23_innothing/60.html#_0" class="internal-link" target="_self" rel="noopener nofollow">60</a></td>
+<td dir="auto"><a data-href="61" href="atlas/23_innothing/61.html#_0" class="internal-link" target="_self" rel="noopener nofollow">61</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="62" href="atlas/23_innothing/62.html#_0" class="internal-link" target="_self" rel="noopener nofollow">62</a></td>
+<td dir="auto"><a data-href="63" href="atlas/23_innothing/63.html#_0" class="internal-link" target="_self" rel="noopener nofollow">63</a></td>
+<td dir="auto"><a data-href="64" href="atlas/23_innothing/64.html#_0" class="internal-link" target="_self" rel="noopener nofollow">64</a></td>
+<td dir="auto"><a data-href="65" href="atlas/23_innothing/65.html#_0" class="internal-link" target="_self" rel="noopener nofollow">65</a></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="66" href="atlas/23_nothing/66.html#_0" class="internal-link" target="_self" rel="noopener nofollow">66</a></td>
+<td dir="auto"><a data-href="67" href="atlas/23_nothing/67.html#_0" class="internal-link" target="_self" rel="noopener nofollow">67</a></td>
+<td dir="auto"><a data-href="68" href="atlas/23_nothing/68.html#_0" class="internal-link" target="_self" rel="noopener nofollow">68</a></td>
+<td dir="auto"><a data-href="69" href="atlas/23_nothing/69.html#_0" class="internal-link" target="_self" rel="noopener nofollow">69</a></td>
+<td dir="auto"><a data-href="70" href="atlas/23_nothing/70.html#_0" class="internal-link" target="_self" rel="noopener nofollow">70</a></td>
+<td dir="auto"><a data-href="71" href="atlas/23_nothing/71.html#_0" class="internal-link" target="_self" rel="noopener nofollow">71</a></td>
+<td dir="auto"><a data-href="72" href="atlas/23_nothing/72.html#_0" class="internal-link" target="_self" rel="noopener nofollow">72</a></td>
+<td dir="auto"><a data-href="73" href="atlas/23_nothing/73.html#_0" class="internal-link" target="_self" rel="noopener nofollow">73</a></td>
+<td dir="auto"><a data-href="74" href="atlas/23_nothing/74.html#_0" class="internal-link" target="_self" rel="noopener nofollow">74</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="75" href="atlas/23_nothing/75.html#_0" class="internal-link" target="_self" rel="noopener nofollow">75</a></td>
+<td dir="auto"><a data-href="76" href="atlas/23_nothing/76.html#_0" class="internal-link" target="_self" rel="noopener nofollow">76</a></td>
+<td dir="auto"><a data-href="77" href="atlas/23_nothing/77.html#_0" class="internal-link" target="_self" rel="noopener nofollow">77</a></td>
+<td dir="auto"><a data-href="78" href="atlas/23_nothing/78.html#_0" class="internal-link" target="_self" rel="noopener nofollow">78</a></td>
+<td dir="auto"><a data-href="79" href="atlas/23_nothing/79.html#_0" class="internal-link" target="_self" rel="noopener nofollow">79</a></td>
+<td dir="auto"><a data-href="80" href="atlas/23_nothing/80.html#_0" class="internal-link" target="_self" rel="noopener nofollow">80</a></td>
+<td dir="auto"><a data-href="81" href="atlas/23_nothing/81.html#_0" class="internal-link" target="_self" rel="noopener nofollow">81</a></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="82" href="atlas/24_uniquely/82.html#_0" class="internal-link" target="_self" rel="noopener nofollow">82</a></td>
+<td dir="auto"><a data-href="83" href="atlas/24_uniquely/83.html#_0" class="internal-link" target="_self" rel="noopener nofollow">83</a></td>
+<td dir="auto"><a data-href="84" href="atlas/24_uniquely/84.html#_0" class="internal-link" target="_self" rel="noopener nofollow">84</a></td>
+<td dir="auto"><a data-href="85" href="atlas/24_uniquely/85.html#_0" class="internal-link" target="_self" rel="noopener nofollow">85</a></td>
+<td dir="auto"><a data-href="86" href="atlas/24_uniquely/86.html#_0" class="internal-link" target="_self" rel="noopener nofollow">86</a></td>
+<td dir="auto"><a data-href="87" href="atlas/24_uniquely/87.html#_0" class="internal-link" target="_self" rel="noopener nofollow">87</a></td>
+<td dir="auto"><a data-href="88" href="atlas/24_uniquely/88.html#_0" class="internal-link" target="_self" rel="noopener nofollow">88</a></td>
+<td dir="auto"><a data-href="89" href="atlas/24_uniquely/89.html#_0" class="internal-link" target="_self" rel="noopener nofollow">89</a></td>
+<td dir="auto"><a data-href="90" href="atlas/24_uniquely/90.html#_0" class="internal-link" target="_self" rel="noopener nofollow">90</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="91" href="atlas/24_uniquely/91.html#_0" class="internal-link" target="_self" rel="noopener nofollow">91</a></td>
+<td dir="auto"><a data-href="92" href="atlas/24_uniquely/92.html#_0" class="internal-link" target="_self" rel="noopener nofollow">92</a></td>
+<td dir="auto"><a data-href="93" href="atlas/24_uniquely/93.html#_0" class="internal-link" target="_self" rel="noopener nofollow">93</a></td>
+<td dir="auto"><a data-href="94" href="atlas/24_uniquely/94.html#_0" class="internal-link" target="_self" rel="noopener nofollow">94</a></td>
+<td dir="auto"><a data-href="95" href="atlas/24_uniquely/95.html#_0" class="internal-link" target="_self" rel="noopener nofollow">95</a></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="96" href="atlas/24_wefind/96.html#_0" class="internal-link" target="_self" rel="noopener nofollow">96</a></td>
+<td dir="auto"><a data-href="97" href="atlas/24_wefind/97.html#_0" class="internal-link" target="_self" rel="noopener nofollow">97</a></td>
+<td dir="auto"><a data-href="98" href="atlas/24_wefind/98.html#_0" class="internal-link" target="_self" rel="noopener nofollow">98</a></td>
+<td dir="auto"><a data-href="99" href="atlas/24_wefind/99.html#_0" class="internal-link" target="_self" rel="noopener nofollow">99</a></td>
+<td dir="auto"><a data-href="100" href="atlas/24_wefind/100.html#_0" class="internal-link" target="_self" rel="noopener nofollow">100</a></td>
+<td dir="auto"><a data-href="101" href="atlas/24_wefind/101.html#_0" class="internal-link" target="_self" rel="noopener nofollow">101</a></td>
+<td dir="auto"><a data-href="102" href="atlas/24_wefind/102.html#_0" class="internal-link" target="_self" rel="noopener nofollow">102</a></td>
+<td dir="auto"><a data-href="103" href="atlas/24_wefind/103.html#_0" class="internal-link" target="_self" rel="noopener nofollow">103</a></td>
+<td dir="auto"><a data-href="104" href="atlas/24_wefind/104.html#_0" class="internal-link" target="_self" rel="noopener nofollow">104</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="105" href="atlas/24_wefind/105.html#_0" class="internal-link" target="_self" rel="noopener nofollow">105</a></td>
+<td dir="auto"><a data-href="106" href="atlas/24_wefind/106.html#_0" class="internal-link" target="_self" rel="noopener nofollow">106</a></td>
+<td dir="auto"><a data-href="107" href="atlas/24_wefind/107.html#_0" class="internal-link" target="_self" rel="noopener nofollow">107</a></td>
+<td dir="auto"><a data-href="108" href="atlas/24_wefind/108.html#_0" class="internal-link" target="_self" rel="noopener nofollow">108</a></td>
+<td dir="auto"><a data-href="109" href="atlas/24_wefind/109.html#_0" class="internal-link" target="_self" rel="noopener nofollow">109</a></td>
+<td dir="auto"><a data-href="110" href="atlas/24_wefind/110.html#_0" class="internal-link" target="_self" rel="noopener nofollow">110</a></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="111" href="atlas/25_luciddreams/111.html#_0" class="internal-link" target="_self" rel="noopener nofollow">111</a></td>
+<td dir="auto"><a data-href="112" href="atlas/25_luciddreams/112.html#_0" class="internal-link" target="_self" rel="noopener nofollow">112</a></td>
+<td dir="auto"><a data-href="113" href="atlas/25_luciddreams/113.html#_0" class="internal-link" target="_self" rel="noopener nofollow">113</a></td>
+<td dir="auto"><a data-href="114" href="atlas/25_luciddreams/114.html#_0" class="internal-link" target="_self" rel="noopener nofollow">114</a></td>
+<td dir="auto"><a data-href="115" href="atlas/25_luciddreams/115.html#_0" class="internal-link" target="_self" rel="noopener nofollow">115</a></td>
+<td dir="auto"><a data-href="116" href="atlas/25_luciddreams/116.html#_0" class="internal-link" target="_self" rel="noopener nofollow">116</a></td>
+<td dir="auto"><a data-href="117" href="atlas/25_luciddreams/117.html#_0" class="internal-link" target="_self" rel="noopener nofollow">117</a></td>
+<td dir="auto"><a data-href="118" href="atlas/25_luciddreams/118.html#_0" class="internal-link" target="_self" rel="noopener nofollow">118</a></td>
+<td dir="auto"><a data-href="119" href="atlas/25_luciddreams/119.html#_0" class="internal-link" target="_self" rel="noopener nofollow">119</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="120" href="atlas/25_luciddreams/120.html#_0" class="internal-link" target="_self" rel="noopener nofollow">120</a></td>
+<td dir="auto"><a data-href="121" href="atlas/25_luciddreams/121.html#_0" class="internal-link" target="_self" rel="noopener nofollow">121</a></td>
+<td dir="auto"><a data-href="122" href="atlas/25_luciddreams/122.html#_0" class="internal-link" target="_self" rel="noopener nofollow">122</a></td>
+<td dir="auto"><a data-href="123" href="atlas/25_luciddreams/123.html#_0" class="internal-link" target="_self" rel="noopener nofollow">123</a></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+<td dir="auto"></td>
+</tr>
+<tr>
+<td dir="auto"><a data-href="124" href="atlas/25_themind/124.html#_0" class="internal-link" target="_self" rel="noopener nofollow">124</a></td>
+<td dir="auto"><a data-href="125" href="atlas/25_themind/125.html#_0" class="internal-link" target="_self" rel="noopener nofollow">125</a></td>
+<td dir="auto"><a data-href="126" href="atlas/25_themind/126.html#_0" class="internal-link" target="_self" rel="noopener nofollow">126</a></td>
+<td dir="auto"><a data-href="127" href="atlas/25_themind/127.html#_0" class="internal-link" target="_self" rel="noopener nofollow">127</a></td>
+<td dir="auto"><a data-href="128" href="atlas/25_themind/128.html#_0" class="internal-link" target="_self" rel="noopener nofollow">128</a></td>
+<td dir="auto"><a data-href="129" href="atlas/25_themind/129.html#_0" class="internal-link" target="_self" rel="noopener nofollow">129</a></td>
+<td dir="auto"><a data-href="130" href="atlas/25_themind/130.html#_0" class="internal-link" target="_self" rel="noopener nofollow">130</a></td>
+<td dir="auto"><a data-href="131" href="atlas/25_themind/131.html#_0" class="internal-link" target="_self" rel="noopener nofollow">131</a></td>
+<td dir="auto"><a data-href="132" href="atlas/25_themind/132.html#_0" class="internal-link" target="_self" rel="noopener nofollow">132</a></td>
+</tr>
+<tr>
+<td dir="auto"></td>
+<td dir="auto"><a data-href="133" href="atlas/25_themind/133.html#_0" class="internal-link" target="_self" rel="noopener nofollow">133</a></td>
+<td dir="auto"><a data-href="134" href="atlas/25_themind/134.html#_0" class="internal-link" target="_self" rel="noopener nofollow">134</a></td>
+<td dir="auto"><a data-href="135" href="atlas/25_themind/135.html#_0" class="internal-link" target="_self" rel="noopener nofollow">135</a></td>
+<td dir="auto"><a data-href="136" href="atlas/25_themind/136.html#_0" class="internal-link" target="_self" rel="noopener nofollow">136</a></td>
+<td dir="auto"><a data-href="137" href="atlas/25_themind/137.html#_0" class="internal-link" target="_self" rel="noopener nofollow">137</a></td>
+<td dir="auto"><a data-href="138" href="atlas/25_themind/138.html#_0" class="internal-link" target="_self" rel="noopener nofollow">138</a></td>
+<td dir="auto"><a data-href="139" href="atlas/25_themind/139.html#_0" class="internal-link" target="_self" rel="noopener nofollow">139</a></td>
+<td dir="auto"><a data-href="140" href="atlas/25_themind/140.html#_0" class="internal-link" target="_self" rel="noopener nofollow">140</a></td>
+</tr>
+</tbody>
+</table></div><div class="footer"><div class="data-bar"></div></div></div></div></div><div id="right-content" class="leaf" style="--sidebar-width: var(--sidebar-width-right);"><div id="right-sidebar" class="sidebar"><div class="sidebar-handle"></div><div class="sidebar-topbar"><div class="topbar-content"></div><div class="clickable-icon sidebar-collapse-icon"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M21 3H3C1.89543 3 1 3.89543 1 5V19C1 20.1046 1.89543 21 3 21H21C22.1046 21 23 20.1046 23 19V5C23 3.89543 22.1046 3 21 3Z"></path><path d="M10 4V20"></path><path d="M4 7H7"></path><path d="M4 10H7"></path><path d="M4 13H7"></path></svg></div></div><div class="sidebar-content-wrapper"><div id="right-sidebar-content" class="leaf-content"><div class="graph-view-wrapper"><div class="feature-header"><div class="feature-title">Interactive Graph</div></div><div class="graph-view-placeholder">
+		<div class="graph-view-container">
+			<div class="graph-icon graph-expand" role="button" aria-label="Expand" data-tooltip-position="top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg></div>
+			<div class="graph-icon graph-global" role="button" aria-label="Global Graph" data-tooltip-position="top"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-git-fork"><circle cx="12" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><circle cx="18" cy="6" r="3"></circle><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"></path><path d="M12 12v3"></path></svg></div>
+			<canvas id="graph-canvas" class="hide" width="512px" height="512px"></canvas>
+		</div>
+		</div></div></div></div><script defer="">let rs = document.querySelector("#right-sidebar"); rs.classList.toggle("is-collapsed", window.innerWidth < 768); rs.style.setProperty("--sidebar-width", localStorage.getItem("sidebar-right-width"));</script></div></div></div></div></body></html>
